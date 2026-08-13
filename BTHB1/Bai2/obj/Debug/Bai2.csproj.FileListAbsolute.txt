@@ -1,0 +1,10 @@
+D:\Offices\Project\BaiThucHanhBuoi1\Bai2\bin\Debug\Bai2.exe.config
+D:\Offices\Project\BaiThucHanhBuoi1\Bai2\bin\Debug\Bai2.exe
+D:\Offices\Project\BaiThucHanhBuoi1\Bai2\bin\Debug\Bai2.pdb
+D:\Offices\Project\BaiThucHanhBuoi1\Bai2\obj\Debug\Bai2.csproj.AssemblyReference.cache
+D:\Offices\Project\BaiThucHanhBuoi1\Bai2\obj\Debug\Bai2.Properties.Resources.resources
+D:\Offices\Project\BaiThucHanhBuoi1\Bai2\obj\Debug\Bai2.csproj.GenerateResource.cache
+D:\Offices\Project\BaiThucHanhBuoi1\Bai2\obj\Debug\Bai2.csproj.CoreCompileInputs.cache
+D:\Offices\Project\BaiThucHanhBuoi1\Bai2\obj\Debug\Bai2.exe
+D:\Offices\Project\BaiThucHanhBuoi1\Bai2\obj\Debug\Bai2.pdb
+D:\Offices\Project\BaiThucHanhBuoi1\Bai2\obj\Debug\Bai2.MainForm.resources
